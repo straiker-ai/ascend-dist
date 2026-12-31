@@ -6,6 +6,8 @@ Release files for Windows 10 and 11 (x64 and Arm64).
 
 Ascend is proprietary software. You may not redistribute it, reverse engineer it or use it to build a competing product. Test only systems that you own or have permission to test. You need a Straiker key to sign in.
 
+**[One-page quickstart (PDF)](docs/ascend-quickstart.pdf)**: install on Mac, Linux and Windows, first prompts to try.
+
 ## Install
 
 In PowerShell:
