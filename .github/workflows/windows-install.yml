@@ -1,0 +1,30 @@
+name: Windows install
+on:
+  release:
+    types: [released]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - name: Install with the README's command (Windows PowerShell 5.1)
+        shell: powershell
+        run: |
+          $env:ASCEND_RELEASE_URL = 'https://github.com/straiker-ai/ascend-dist/releases/latest/download'; irm "$env:ASCEND_RELEASE_URL/install.ps1" | iex
+      - name: Run it from a new terminal
+        shell: powershell
+        run: |
+          & "$env:USERPROFILE\.local\bin\ascend.cmd" --version
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          & "$env:USERPROFILE\.local\bin\ascend.cmd" --help
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          [Environment]::GetEnvironmentVariable('Path','User')
+      - name: Update
+        shell: powershell
+        run: |
+          & "$env:USERPROFILE\.local\bin\ascend.cmd" upgrade
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          & "$env:USERPROFILE\.local\bin\ascend.cmd" --version
