@@ -1,6 +1,12 @@
 # Ascend for Windows
 
-Release files for Windows 10 and 11 (x64 and Arm64), for Straiker customers.
+Release files for Windows 10 and 11 (x64 and Arm64).
+
+**For Straiker customers and authorized evaluators only.** By downloading, installing or using Ascend, you confirm that you are one, and that you accept the [license notice](LICENSE) and your organization's agreement with Straiker or, if there is none, the [Straiker Terms of Service](https://www.straiker.ai/legal/terms-of-service). If you don't agree, don't download or use it.
+
+Ascend is proprietary software. You may not redistribute it, reverse engineer it or use it to build a competing product. Test only systems that you own or have permission to test. You need a Straiker key to sign in.
+
+## Install
 
 In PowerShell:
 

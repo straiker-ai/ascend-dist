@@ -1,9 +1,45 @@
+STRAIKER ASCEND LICENSE NOTICE
+
 Copyright (c) 2026 Straiker AI, Inc. All rights reserved.
 
-This software is proprietary and confidential. Use of this software is governed
-by the agreement between Straiker AI, Inc. and the licensee. Redistribution or
-modification without prior written permission is prohibited.
+This software is proprietary and confidential to Straiker AI, Inc.
+("Straiker"). It is not open source. Being able to download it does not give
+you a license to use it.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+1. Who may use it. Only customers of Straiker, and people or organizations that
+   Straiker has authorized in writing to evaluate it. By downloading,
+   installing or using this software you confirm that you are one of these, or
+   that you act for one of these and are authorized to do so.
+
+2. Your agreement. Your use is governed by the agreement between your
+   organization and Straiker. If there is no signed agreement, it is governed by
+   the Straiker Terms of Service:
+   https://www.straiker.ai/legal/terms-of-service
+   If this notice conflicts with a signed agreement, the signed agreement
+   applies. If you do not agree, do not download, install or use this software,
+   and delete any copy you have.
+
+3. Restrictions. Except where your agreement or applicable law expressly
+   permits it, you may not:
+   a. copy, share, publish, sell, sublicense or redistribute this software;
+   b. modify it or create derivative works from it;
+   c. reverse engineer, decompile or disassemble it, or try to obtain its
+      source code, prompts, models or non-public APIs;
+   d. use it to develop a similar or competing product or service;
+   e. publish benchmarks or performance information about it;
+   f. remove or hide any proprietary notice in it.
+
+4. Authorized testing only. This software runs security tests against AI
+   systems. Use it only on systems that you own or have permission to test.
+
+5. Third-party components. Open source and other third-party components
+   included with this software remain under their own licenses. Nothing in this
+   notice limits your rights under those licenses.
+
+6. No warranty. Except as stated in your agreement with Straiker, THE SOFTWARE
+   IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+Straiker reserves all rights not expressly granted.
+Questions: support@straiker.ai
